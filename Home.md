@@ -1,11 +1,11 @@
 # Studio Wromo Team Looking for - Video Editor - Photo Editor - Audio Editor - Course presenter
 
 
-###  Welcome to the Courses wiki by Ghepes with Studio Wromo Marketplace!
+### Welcome to the Courses wiki by Ghepes with Studio Wromo Marketplace!
 
 ## we are looking to form a team for global online courses in several languages
-## We are looking for  - Video Editor - Photo Editor - Audio Editor - Course presenter
 
+## We are looking for  - Video Editor - Photo Editor - Audio Editor - Course presenter
 
 ## [Register NOW](https://docs.google.com/forms/d/e/1FAIpQLScts2opAF7Kk3iU3twjJLoNhsbG6dEmxjqMUgHW_TS5KUlZ2A/viewform?usp=sf_link)
 
