@@ -6,7 +6,10 @@
 ## we are looking to form a team for global online courses in several languages
 ## We are looking for  - Video Editor - Photo Editor - Audio Editor - Course presenter
 
-[forms/viewform Register](https://docs.google.com/forms/d/e/1FAIpQLScts2opAF7Kk3iU3twjJLoNhsbG6dEmxjqMUgHW_TS5KUlZ2A/viewform?usp=sf_link)
+
+## [Register NOW](https://docs.google.com/forms/d/e/1FAIpQLScts2opAF7Kk3iU3twjJLoNhsbG6dEmxjqMUgHW_TS5KUlZ2A/viewform?usp=sf_link)
+
+My GitHub Sponsors profile is live! You can sponsor me to support my open source work 💖 https://github.com/sponsors/Ghepes?o=sd&sc=t 
 
 ---------
 
